@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+</head>
+<body>
+
+    <h1>ฟอร์มสั่งอาหาร</h1>
+
+    <div class="container">
+        <form action="../index.html" method="GET" class="form-layout">
+            
+            <div class="section">
+                <h2>เลือกรายการอาหาร</h2>
+                
+                <div>
+                    <div>
+                        <label><input type="checkbox" name="food1"> ไก่ทอดวิงซ์แซ่บ</label>
+                        <span style="color: #4caf50; font-weight: bold;">฿ 89</span>
+                    </div>
+                    <div>
+                        <label>จำนวน:</label>
+                        <input type="number" name="qty1" min="1" value="1">
+                        <label>คำสั่งพิเศษ:</label>
+                        <input type="text" name="note1" placeholder="เช่น ขอผงแซ่บเยอะๆ">
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <label><input type="checkbox" name="food2"> ไก่ทอดออริจินัล</label>
+                        <span style="color: #4caf50; font-weight: bold;">฿ 119</span>
+                    </div>
+                    <div>
+                        <label>จำนวน:</label>
+                        <input type="number" name="qty2" min="1" value="1">
+                        <label>คำสั่งพิเศษ:</label>
+                        <input type="text" name="note2" placeholder="เช่น ขอส่วนสะโพก">
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <label><input type="checkbox" name="food3"> ชุดอิ่มคุ้ม</label>
+                        <span style="color: #4caf50; font-weight: bold;">฿ 300</span>
+                    </div>
+                    <div>
+                        <label>จำนวน:</label>
+                        <input type="number" name="qty3" min="1" value="1">
+                        <label>คำสั่งพิเศษ:</label>
+                        <input type="text" name="note3" placeholder="เช่น ซอสพริกเยอะๆ">
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <label><input type="checkbox" name="food4"> ข้าวไก่แซ่บ</label>
+                        <span style="color: #4caf50; font-weight: bold;">฿ 69</span>
+                    </div>
+                    <div>
+                        <label>จำนวน:</label>
+                        <input type="number" name="qty4" min="1" value="1">
+                        <label>คำสั่งพิเศษ:</label>
+                        <input type="text" name="note4" placeholder="เช่น ขอข้าวเยอะๆ">
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <label><input type="checkbox" name="food5"> ชิซซ่า</label>
+                        <span style="color: #4caf50; font-weight: bold;">฿ 129</span>
+                    </div>
+                    <div>
+                        <label>จำนวน:</label>
+                        <input type="number" name="qty5" min="1" value="1">
+                        <label>คำสั่งพิเศษ:</label>
+                        <input type="text" name="note5" placeholder="เช่น ไม่ใส่สับปะรด">
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2>ข้อมูลจัดส่งและเวลา</h2>
+                
+                <div>
+                    <label for="fullname">ชื่อผู้รับ:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="ชื่อ-นามสกุลของคุณ" required>
+                </div>
+
+                <div>
+                    <label for="phone">เบอร์โทรศัพท์:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="08XXXXXXXX" required>
+                </div>
+
+                <div>
+                    <div>
+                        <label for="date">วันที่ต้องการรับอาหาร:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div>
+                        <label for="time">เวลาที่ต้องการรับอาหาร:</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+                <br>
+                <div>
+                    <label for="address">ที่อยู่จัดส่ง:</label>
+                    <textarea id="address" name="address" rows="3" placeholder="ระบุ บ้านเลขที่, ซอย, ถนน, ตำบล, อำเภอ" required></textarea>
+                </div>
+
+                <button type="submit">ยืนยันรายการสั่งซื้อ</button>
+            </div>
+
+        </form>
+    </div>
+    
+    <a href="../index.html" class="back-link">กลับสู่หน้าแรก (Home)</a>
+
+</body>
+</html>
